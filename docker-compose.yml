@@ -1,0 +1,15 @@
+services:
+  travel-plan:
+    build: .
+    restart: unless-stopped
+    volumes:
+      - travel-data:/app/data
+    networks:
+      - travel
+
+networks:
+  travel:
+    external: true
+    name: travel-proxy
+volumes:
+  travel-data:

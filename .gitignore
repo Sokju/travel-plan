@@ -1,0 +1,4 @@
+data/
+backups/
+.venv/
+__pycache__/
